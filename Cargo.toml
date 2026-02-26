@@ -1,0 +1,8 @@
+[package]
+name = "embedded_rust_test"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+panic-halt = "1.0.0"
+attiny-hal = { git = "https://github.com/Rahix/avr-hal", features = ["attiny85", "rt"] }

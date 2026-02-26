@@ -1,0 +1,21 @@
+[build]
+target = "avr-none"
+
+[target.avr-none]
+rustflags = [
+    "-C", "target-cpu=attiny85",
+    "-C", "link-arg=-nodefaultlibs",
+    "-C", "link-arg=-nostartfiles",
+]
+
+[unstable]
+build-std = ["core"]
+
+[profile.dev]
+panic = "abort"
+opt-level = "s"
+lto = true
+
+[profile.release]
+panic = "abort"
+lto = true
