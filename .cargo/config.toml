@@ -3,9 +3,12 @@ target = "avr-none"
 
 [target.avr-none]
 rustflags = [
-    "-C", "target-cpu=attiny85",
-    "-C", "link-arg=-nodefaultlibs",
-    "-C", "link-arg=-nostartfiles",
+    "-C",
+    "target-cpu=attiny85",
+    "-C",
+    "link-arg=-nodefaultlibs",
+    "-C",
+    "link-arg=-nostartfiles",
 ]
 
 [unstable]
